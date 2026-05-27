@@ -1,0 +1,12 @@
+{
+    "meta": {
+        "module": "routerppdate",
+        "uuid": 733181,
+        "checksum": "1inni"
+    },
+    "settings": {
+        "retries": 3,
+        "enabled": true,
+        "mode": "debug"
+    }
+}
